@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "371991902811",
+    "project_id": "sukifloris-d06cc",
+    "storage_bucket": "sukifloris-d06cc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:371991902811:android:aabdd3fd52704736ae1d7e",
+        "android_client_info": {
+          "package_name": "com.smk.sukifloris"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZBPNve-5JvTXAMc0WISQ19rRQnVRWsJo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

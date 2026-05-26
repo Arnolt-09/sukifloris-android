@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_min_height">700dp</dimen>
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="icon_size_small">20dp</dimen>
+    <dimen name="icon_size_medium">24dp</dimen>
+    <dimen name="icon_size_large">40dp</dimen>
+    <dimen name="avatar_size">40dp</dimen>
+    <dimen name="product_image_height">160dp</dimen>
+</resources>

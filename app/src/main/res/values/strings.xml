@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">SukiFloris</string>
+    <string name="app_tagline">Taman Keindahan di Genggaman Anda</string>
+
+    <!-- Auth -->
+    <string name="login">Masuk</string>
+    <string name="register">Daftar</string>
+    <string name="logout">Keluar</string>
+    <string name="email">Email</string>
+    <string name="password">Kata Sandi</string>
+    <string name="confirm_password">Konfirmasi Kata Sandi</string>
+    <string name="full_name">Nama Lengkap</string>
+    <string name="forgot_password">Lupa Kata Sandi?</string>
+    <string name="sign_in_google">Masuk dengan Google</string>
+    <string name="no_account">Belum punya akun? </string>
+    <string name="have_account">Sudah punya akun? </string>
+    <string name="register_here">Daftar di sini</string>
+    <string name="login_here">Masuk di sini</string>
+
+    <!-- Home -->
+    <string name="search_hint">Cari tanaman, pupuk, alat…</string>
+    <string name="categories">Kategori</string>
+    <string name="products">Produk</string>
+    <string name="empty_state">Produk tidak ditemukan</string>
+    <string name="greeting">Halo, </string>
+
+    <!-- Categories -->
+    <string name="cat_all">Semua</string>
+    <string name="cat_flowers">Bunga</string>
+    <string name="cat_tools">Alat Berkebun</string>
+    <string name="cat_fertilizer">Pupuk</string>
+    <string name="cat_seeds">Bibit</string>
+
+    <!-- Product Detail -->
+    <string name="add_to_cart">Keranjang</string>
+    <string name="buy_now">Beli Sekarang</string>
+    <string name="product_description">Deskripsi Produk</string>
+    <string name="category_label">Kategori</string>
+    <string name="price_label">Harga</string>
+    <string name="stock_label">Stok</string>
+
+    <!-- Cart -->
+    <string name="cart">Keranjang</string>
+    <string name="cart_empty">Keranjang Anda masih kosong</string>
+    <string name="cart_empty_sub">Mulai belanja dan tambahkan produk ke keranjang</string>
+    <string name="checkout">Checkout</string>
+    <string name="total">Total</string>
+
+    <!-- Settings -->
+    <string name="settings">Pengaturan</string>
+    <string name="account">Akun</string>
+    <string name="notifications">Notifikasi</string>
+    <string name="notifications_desc">Aktifkan notifikasi promo dan pesanan</string>
+    <string name="profile">Profil</string>
+    <string name="edit_profile">Edit Profil</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+
+    <!-- IMPORTANT: Replace with your actual Firebase Web Client ID from google-services.json -->
+    <string name="default_web_client_id">371991902811-jtn13h8h2mgbpetro01drino1ftvfctu.apps.googleusercontent.com</string>
+</resources>

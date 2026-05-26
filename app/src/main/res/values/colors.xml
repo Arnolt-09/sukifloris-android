@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="primary">#2E7D32</color>
+    <color name="primary_dark">#1B5E20</color>
+    <color name="primary_light">#4CAF50</color>
+    <color name="primary_container">#C8E6C9</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#1B5E20</color>
+
+    <!-- Secondary -->
+    <color name="secondary">#558B2F</color>
+    <color name="secondary_container">#DCEDC8</color>
+    <color name="on_secondary_container">#33691E</color>
+
+    <!-- Accent / CTA -->
+    <color name="accent">#E65100</color>
+    <color name="accent_light">#FF8F00</color>
+
+    <!-- Background & Surface -->
+    <color name="background">#FAFDF6</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F1F8E9</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#616161</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Status -->
+    <color name="error">#B00020</color>
+    <color name="success">#2E7D32</color>
+    <color name="warning">#FF8F00</color>
+
+    <!-- Neutral -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="overlay">#80000000</color>
+
+    <!-- Shadow / Elevation -->
+    <color name="shadow">#1A000000</color>
+</resources>
