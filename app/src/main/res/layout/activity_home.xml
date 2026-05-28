@@ -14,12 +14,16 @@
 
     <androidx.core.widget.NestedScrollView
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:clipChildren="false">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical">
+            android:orientation="vertical"
+            android:clipChildren="false"
+            android:clipToPadding="false">
 
             <!-- Header Section -->
             <LinearLayout
@@ -164,7 +168,9 @@
                 android:orientation="horizontal"
                 android:paddingHorizontal="16dp"
                 android:paddingTop="16dp"
-                android:paddingBottom="4dp">
+                android:paddingBottom="14dp"
+                android:clipToPadding="false"
+                android:clipChildren="false">
 
                 <!-- Kartu: Pesanan Saya -->
                 <com.google.android.material.card.MaterialCardView
@@ -173,9 +179,12 @@
                     android:layout_height="80dp"
                     android:layout_weight="1"
                     android:layout_marginEnd="8dp"
-                    app:cardCornerRadius="16dp"
-                    app:cardElevation="4dp"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="6dp"
+                    app:cardMaxElevation="10dp"
                     app:cardBackgroundColor="@color/primary"
+                    app:strokeWidth="0dp"
+                    app:strokeColor="@android:color/transparent"
                     android:clickable="true"
                     android:focusable="true">
 
@@ -224,9 +233,12 @@
                     android:layout_height="80dp"
                     android:layout_weight="1"
                     android:layout_marginStart="8dp"
-                    app:cardCornerRadius="16dp"
-                    app:cardElevation="4dp"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="6dp"
+                    app:cardMaxElevation="10dp"
                     app:cardBackgroundColor="#E8F5E9"
+                    app:strokeWidth="0dp"
+                    app:strokeColor="@android:color/transparent"
                     android:clickable="true"
                     android:focusable="true">
 

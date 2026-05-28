@@ -6,8 +6,11 @@
     android:layout_height="wrap_content"
     android:layout_margin="6dp"
     app:cardCornerRadius="16dp"
-    app:cardElevation="4dp"
+    app:cardElevation="3dp"
+    app:cardMaxElevation="6dp"
     app:cardBackgroundColor="@color/white"
+    app:strokeWidth="0dp"
+    app:strokeColor="@android:color/transparent"
     android:foreground="?attr/selectableItemBackground">
 
     <LinearLayout
@@ -32,7 +35,7 @@
             android:orientation="vertical"
             android:padding="10dp">
 
-            <!-- Product Name -->
+            <!-- Product Name — minLines=2 ensures all cards reserve the same height -->
             <TextView
                 android:id="@+id/tv_product_name"
                 android:layout_width="match_parent"
@@ -41,6 +44,7 @@
                 android:textColor="@color/text_primary"
                 android:textSize="13sp"
                 android:textStyle="bold"
+                android:minLines="2"
                 android:maxLines="2"
                 android:ellipsize="end"
                 android:lineSpacingMultiplier="1.2" />
